@@ -1,0 +1,11 @@
+﻿*.dt
+*.1CD
+*.1CL
+*.cfl
+*.lgp
+*.log
+*.bak
+.env
+*.p12
+*.pfx
+*.key

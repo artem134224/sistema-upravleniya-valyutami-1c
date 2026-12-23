@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<DocumentJournal uuid="21567973-0baf-4d4a-80b4-468708c9ed69">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentJournalSelection.ДокументыСВалютами" category="Selection">
+				<xr:TypeId>73391683-c960-47ba-b5ec-ce81a53fd6ac</xr:TypeId>
+				<xr:ValueId>232c01ad-b29f-49c9-a04d-e7c56f839c71</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentJournalList.ДокументыСВалютами" category="List">
+				<xr:TypeId>d5add010-a711-472c-ad8d-5892f18076e3</xr:TypeId>
+				<xr:ValueId>d72488eb-f38b-42d9-a867-0a48d45f11ee</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentJournalManager.ДокументыСВалютами" category="Manager">
+				<xr:TypeId>c135eeb3-b6c5-4791-8df7-d6d602179c99</xr:TypeId>
+				<xr:ValueId>14703cef-af8a-46cf-b8bf-3f3c01c244d7</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>ДокументыСВалютами</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документы с валютами</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<DefaultForm/>
+			<AuxiliaryForm/>
+			<UseStandardCommands>true</UseStandardCommands>
+			<RegisteredDocuments>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ОперацииСВалютамиПродажа</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ОперацииСВалютамиПокупка</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.РеализацияАктива</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПоступлениеДС</xr:Item>
+			</RegisteredDocuments>
+			<IncludeHelpInContents>false</IncludeHelpInContents>
+			<ListPresentation/>
+			<ExtendedListPresentation/>
+			<Explanation/>
+		</Properties>
+		<ChildObjects/>
+	</DocumentJournal>
+</MetaDataObject>

@@ -1,0 +1,147 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<InputField name="Номер" id="1">
+			<DataPath>Объект.Number</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Дата" id="4">
+			<DataPath>Объект.Date</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="ДатаОперации" id="7">
+			<DataPath>Объект.ДатаОперации</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаОперацииКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ДатаОперацииРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="Сотрудник" id="10">
+			<DataPath>Объект.Сотрудник</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="СотрудникКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="СотрудникРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<Table name="ОперацияПокупки" id="13">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.ОперацияПродажа</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ОперацияПокупкиКонтекстноеМеню" id="14"/>
+			<AutoCommandBar name="ОперацияПокупкиКоманднаяПанель" id="15"/>
+			<ExtendedTooltip name="ОперацияПокупкиРасширеннаяПодсказка" id="16"/>
+			<SearchStringAddition name="ОперацияПокупкиСтрокаПоиска" id="17">
+				<AdditionSource>
+					<Item>ОперацияПокупки</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ОперацияПокупкиСтрокаПоискаКонтекстноеМеню" id="18"/>
+				<ExtendedTooltip name="ОперацияПокупкиСтрокаПоискаРасширеннаяПодсказка" id="19"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ОперацияПокупкиСостояниеПросмотра" id="20">
+				<AdditionSource>
+					<Item>ОперацияПокупки</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ОперацияПокупкиСостояниеПросмотраКонтекстноеМеню" id="21"/>
+				<ExtendedTooltip name="ОперацияПокупкиСостояниеПросмотраРасширеннаяПодсказка" id="22"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ОперацияПокупкиУправлениеПоиском" id="23">
+				<AdditionSource>
+					<Item>ОперацияПокупки</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ОперацияПокупкиУправлениеПоискомКонтекстноеМеню" id="24"/>
+				<ExtendedTooltip name="ОперацияПокупкиУправлениеПоискомРасширеннаяПодсказка" id="25"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ОперацияПокупкиНомерСтроки" id="26">
+					<DataPath>Объект.ОперацияПродажа.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОперацияПокупкиНомерСтрокиКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ОперацияПокупкиНомерСтрокиРасширеннаяПодсказка" id="28"/>
+				</LabelField>
+				<InputField name="ОперацияПокупкиТипОперации" id="29">
+					<DataPath>Объект.ОперацияПродажа.ТипОперации</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОперацияПокупкиТипОперацииКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ОперацияПокупкиТипОперацииРасширеннаяПодсказка" id="31"/>
+				</InputField>
+				<InputField name="ОперацияПокупкиКодТипаОперации" id="47">
+					<DataPath>1/0:a06b2768-cdaa-453d-a30a-bd01eeed13bb/0:e656f14e-ff44-4df3-9c7c-45c54eb7fea6</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОперацияПокупкиКодТипаОперацииКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="ОперацияПокупкиКодТипаОперацииРасширеннаяПодсказка" id="49"/>
+				</InputField>
+				<InputField name="ОперацияПокупкиВалюта" id="32">
+					<DataPath>Объект.ОперацияПродажа.Валюта</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОперацияПокупкиВалютаКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ОперацияПокупкиВалютаРасширеннаяПодсказка" id="34"/>
+					<Events>
+						<Event name="OnChange">ОперацииВалютаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ОперацияПокупкиСуммаПокупки" id="35">
+					<DataPath>Объект.ОперацияПродажа.СуммаПокупки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОперацияПокупкиСуммаПокупкиКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ОперацияПокупкиСуммаПокупкиРасширеннаяПодсказка" id="37"/>
+					<Events>
+						<Event name="OnChange">ОперацииСуммаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ОперацияПокупкиКурсПокупки" id="44">
+					<DataPath>Объект.ОперацияПродажа.КурсПокупки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОперацияПокупкиКурсПокупкиКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="ОперацияПокупкиКурсПокупкиРасширеннаяПодсказка" id="46"/>
+				</InputField>
+				<InputField name="ОперацияПокупкиКурсПродажи" id="38">
+					<DataPath>Объект.ОперацияПродажа.КурсПродажи</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОперацияПокупкиКурсПродажиКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="ОперацияПокупкиКурсПродажиРасширеннаяПодсказка" id="40"/>
+				</InputField>
+				<InputField name="ОперацияПокупкиСуммаОплатыВРублях" id="41">
+					<DataPath>Объект.ОперацияПродажа.СуммаОплатыВРублях</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ОперацияПокупкиСуммаОплатыВРубляхКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="ОперацияПокупкиСуммаОплатыВРубляхРасширеннаяПодсказка" id="43"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ОперацииСВалютамиПродажа</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>
